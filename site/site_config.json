@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "tenantId": "04cbf47b-534d-4c02-b687-2f92ebf7fd33",
+  "templateId": "emoji_explorer",
+  "siteName": "Cedar Hollow Elementary PTA",
+  "tagline": "Cedar Hollow PTA connects families, teachers and neighbors so every child feels known, safe and excited to learn. We fund field trips and classroom grants, run the fall festival and spring book fair, and make sure every family can take part, whatever their schedule or budget.",
+  "brand": {
+    "primaryColor": "#2f7d4a",
+    "secondaryColor": "#f4b942",
+    "fontHeading": "Poppins",
+    "fontBody": "Inter"
+  },
+  "contact": {
+    "email": "support+e2e-mxml48bn-cedar@pta-ai.org",
+    "phone": "8285550147",
+    "address": "418 Laurel Ridge Road, Asheville, NC 28805"
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "title": "Home",
+      "blocks": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "heading": "Cedar Hollow Elementary PTA",
+          "body": "Cedar Hollow PTA connects families, teachers and neighbors so every child feels known, safe and excited to learn. We fund field trips and classroom grants, run the fall festival and spring book fair, and make sure every family can take part, whatever their schedule or budget."
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "About",
+      "blocks": [
+        {
+          "id": "about",
+          "type": "section",
+          "heading": "About Us",
+          "body": "Cedar Hollow Elementary PTA at E2E Live Cedar Hollow Elementary Cedar Hollow PTA connects families, teachers and neighbors so every child feels known, safe and excited to learn. We fund field trips and classroom grants, run the fall festival and spring book fair, and make sure every family can take part, whatever their schedule or budget."
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "blocks": [
+        {
+          "id": "contact",
+          "type": "cta",
+          "heading": "Contact",
+          "body": "Reach out for support and questions. Address: 418 Laurel Ridge Road, Asheville, NC 28805. Phone: 8285550147.",
+          "ctaText": "Email Us",
+          "ctaHref": "mailto:support+e2e-mxml48bn-cedar@pta-ai.org"
+        }
+      ]
+    },
+    {
+      "slug": "privacy",
+      "title": "Privacy",
+      "blocks": [
+        {
+          "id": "privacy",
+          "type": "section",
+          "heading": "Privacy",
+          "body": "We respect your privacy and protect your information."
+        }
+      ]
+    },
+    {
+      "slug": "connect",
+      "title": "Connect",
+      "blocks": [
+        {
+          "id": "connect",
+          "type": "section",
+          "heading": "Follow Us",
+          "body": "Stay connected: https://facebook.com/cedarhollowpta-e2e, https://instagram.com/cedarhollowpta_e2e, https://x.com/cedarhollow_e2e"
+        }
+      ]
+    }
+  ]
+}
